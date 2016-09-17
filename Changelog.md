@@ -3,6 +3,7 @@
 * Sometimes the scripts log would show a dash `-` instead of GUID in ArmA 2. Updated the regex to account for this.
 * Fixed a few things in the readme that were outdated.
 
+<br>
 #### August 9, 2016 v1.0.4
 * Resolved an issue where script restrictions would not be detected if the restriction number was greater than 9 (and therefore the exception would not be generated). I deserve a facepalm for that.
 * The debug log will no longer output the code from a duplicate restriction. This should make reading the debug log a lot easier, and you can always check the backup script logs for the actual code and other info.
